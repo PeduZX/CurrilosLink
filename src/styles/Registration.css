@@ -39,7 +39,7 @@
   letter-spacing: 0.5px;
 }
 .registration-overline-label {
-  color: #737373;
+  color: #858585;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -73,7 +73,7 @@
   font-weight: 600;
 }
 .registration-section-heading p {
-  color: #737373;
+  color: #858585;
   font-size: 11px;
 }
 .registration-form {
@@ -102,6 +102,7 @@
   color: #38bdf8;
   font-weight: 600;
 }
+.city-select-hint { color: #858585; font-size: 11px; line-height: 1.4; }
 .form-field input,
 .form-field select,
 .form-field textarea {
@@ -124,7 +125,7 @@
 }
 .form-field input::placeholder,
 .form-field textarea::placeholder {
-  color: #737373;
+  color: #858585;
 }
 .form-field input:focus,
 .form-field select:focus,

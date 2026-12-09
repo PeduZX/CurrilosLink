@@ -1,19 +1,18 @@
 const mysql2 = require('mysql2');
 
-const conexao = mysql2.createConnection({
+const connection = mysql2.createConnection({
     host: 'localhost',
     user: 'root',
-    password: '',
+    password: 'root',
     database: 'CurriculosLink'
 });
 
-conexao.connect((erro) => {
-    if(erro){
-        console.log('Erro ao conectar ao banco de dados:', erro);
-        return;
-    }
-    console.log('Conexão bem-sucedida ao banco de dados!');
-})
+connection.connect((err) => {
+  if (err) {
+    throw err;
+  } else {
+    console.log("MySql Conectado");
+  }
+});
 
-module.exports = conexao;
-
+module.exports = connection;

@@ -1,0 +1,49 @@
+.role-dashboard { width: min(1120px, calc(100% - 48px)); margin: 0 auto; padding: 58px 0 90px; }
+.role-dashboard-heading { margin-bottom: 28px; }
+.dashboard-eyebrow { display: inline-flex; align-items: center; gap: 8px; color: #d6a56b; font-size: 10px; font-weight: 750; letter-spacing: .14em; }
+.role-dashboard-heading h1 { margin-top: 12px; color: #f1eee6; font-size: clamp(30px, 4vw, 46px); letter-spacing: -.04em; }
+.role-dashboard-heading p { margin-top: 8px; color: #a6a093; font-size: 14px; line-height: 1.6; }
+.role-search { display: flex; align-items: center; gap: 11px; min-height: 52px; padding: 0 15px; border: 1px solid #37352d; border-radius: 11px; background: #1b1c17; color: #aaa18f; }
+.role-search input { width: 100%; border: 0; outline: 0; background: transparent; color: #f1eee6; font-size: 14px; }
+.role-search input::placeholder { color: #888477; }
+.dashboard-count { margin: 22px 0 12px; color: #aaa18f; font-size: 13px; }
+.dashboard-message { margin: 14px 0; padding: 12px 14px; border: 1px solid #594a37; border-radius: 9px; background: rgba(200, 135, 76, .08); color: #e8c99e; font-size: 13px; }
+.recruiter-results, .admin-user-list { display: grid; gap: 12px; }
+.recruiter-result, .admin-user-row { display: flex; align-items: center; gap: 16px; padding: 18px; border: 1px solid #37352d; border-radius: 13px; background: #1b1c18; }
+.recruiter-result-main { min-width: 0; flex: 1; }
+.recruiter-result h2, .admin-user-row h2 { color: #f1eee6; font-size: 15px; font-weight: 650; }
+.recruiter-result-main > p, .admin-user-row p { margin-top: 4px; color: #a6a093; font-size: 13px; }
+.recruiter-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+.recruiter-tags span { padding: 5px 8px; border: 1px solid #444033; border-radius: 6px; background: #27271f; color: #ddd2bc; font-size: 10px; }
+.recruiter-location { max-width: 220px; color: #aaa18f; font-size: 12px; text-align: right; }
+.dashboard-empty { padding: 20px 0; color: #a6a093; font-size: 13px; }
+.admin-summary { display: inline-flex; align-items: center; gap: 10px; margin: 4px 0 24px; padding: 12px 15px; border: 1px solid #484234; border-radius: 10px; background: rgba(200, 135, 76, .08); color: #e0c29a; font-size: 13px; }
+.admin-user-row { justify-content: space-between; }
+.admin-user-row label { display: grid; gap: 6px; color: #a6a093; font-size: 11px; }
+.admin-user-row select { min-width: 160px; padding: 9px 10px; border: 1px solid #454237; border-radius: 8px; background: #141510; color: #eee9de; font-size: 12px; }
+.admin-user-row select:disabled { opacity: .6; }
+
+:root[data-theme="light"] .role-dashboard-heading h1 { color: #292820; }
+:root[data-theme="light"] .role-dashboard-heading p,
+:root[data-theme="light"] .dashboard-count,
+:root[data-theme="light"] .admin-user-row label { color: #716d62; }
+:root[data-theme="light"] .role-search,
+:root[data-theme="light"] .recruiter-result,
+:root[data-theme="light"] .admin-user-row { border-color: #e3dccf; background: #fffdf8; }
+:root[data-theme="light"] .role-search input { color: #282720; }
+:root[data-theme="light"] .role-search input::placeholder { color: #898477; }
+:root[data-theme="light"] .recruiter-result h2,
+:root[data-theme="light"] .admin-user-row h2 { color: #292820; }
+:root[data-theme="light"] .recruiter-result-main > p,
+:root[data-theme="light"] .admin-user-row p,
+:root[data-theme="light"] .recruiter-location { color: #716d62; }
+:root[data-theme="light"] .recruiter-tags span { border-color: #e8ddcc; background: #f7f0e5; color: #745535; }
+:root[data-theme="light"] .admin-user-row select { border-color: #d6cebf; background: #fff; color: #292820; }
+
+@media (max-width: 640px) {
+  .role-dashboard { width: min(100% - 32px, 1120px); padding-top: 42px; }
+  .recruiter-result { align-items: flex-start; flex-wrap: wrap; }
+  .recruiter-location { width: 100%; max-width: none; text-align: left; padding-left: 72px; }
+  .admin-user-row { align-items: flex-start; flex-direction: column; }
+  .admin-user-row label, .admin-user-row select { width: 100%; }
+}

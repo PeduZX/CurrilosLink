@@ -1,0 +1,1 @@
+Arquivos de banco de dados: dbconfig.js configura a conexão MySQL; CurriculosLink_atualizado.sql descreve o esquema esperado; migrations contém alterações incrementais. Leia os comentários e faça backup antes de executar SQL; nada é aplicado automaticamente pela aplicação.

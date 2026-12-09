@@ -1,0 +1,17 @@
+export const FUNCOES_TI = [
+  "Desenvolvedor(a) Web Front-end",
+  "Desenvolvedor(a) Web Back-end",
+  "Desenvolvedor(a) Full Stack",
+  "Desenvolvedor(a) Mobile",
+  "Engenheiro(a) de Software",
+  "Analista de Dados",
+  "Cientista de Dados",
+  "Engenheiro(a) de Dados",
+  "Analista de BI",
+  "QA / Analista de Testes",
+  "DevOps / SRE",
+  "UX/UI Designer",
+  "Segurança da Informação",
+  "Suporte Técnico em TI",
+  "Product Manager / Product Owner",
+];

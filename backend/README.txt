@@ -1,0 +1,1 @@
+Backend da aplicação. src contém a API Express; db contém conexão, esquema SQL de referência e migrações. Configure backend/.env e a conexão MySQL em db/dbconfig.js antes de iniciar. Uploads em backend/uploads são dados gerados e ignorados pelo Git.

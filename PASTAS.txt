@@ -1,0 +1,10 @@
+Visão rápida da raiz do CurriculosLink:
+- src/: interface React, componentes, telas, dados locais, hooks, contexto e estilos.
+- backend/: API Express, configuração MySQL, esquema de referência e migrações.
+- public/: ícones e arquivos públicos do frontend.
+- scripts/: comandos auxiliares de desenvolvimento.
+- README.md: documentação principal, instalação, dependências, banco de dados e rotas.
+- package.json/package-lock.json: scripts e dependências instaladas pelo npm.
+- vite.config.js: configuração do Vite.
+
+node_modules, dist, .git e backend/uploads são pastas locais/geradas ou de dados e não recebem este arquivo.

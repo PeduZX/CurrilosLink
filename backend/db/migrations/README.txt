@@ -1,0 +1,1 @@
+Migrações SQL para bancos existentes. README.md explica quando a migração 001_tipo_conta.sql é necessária. Confira a estrutura atual do banco e faça backup antes de executá-la; não aplique se a coluna tipoConta já existir.

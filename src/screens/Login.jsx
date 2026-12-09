@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { ArrowRight, BriefcaseBusiness, Eye, EyeOff, LockKeyhole, Mail } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import Header from "../components/Header.jsx";
 import "../styles/Login.css";
 
@@ -15,12 +16,38 @@ function GoogleMark() {
 }
 
 export default function Login() {
+  const navigate = useNavigate();
   const [mensagem, setMensagem] = useState("");
   const [mostrarSenha, setMostrarSenha] = useState(false);
+  const [enviando, setEnviando] = useState(false);
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault();
-    setMensagem("A autenticação estará disponível assim que sua conta for conectada.");
+    setEnviando(true);
+    setMensagem("");
+
+    const dados = new FormData(event.currentTarget);
+    try {
+      const response = await fetch("http://localhost:3000/users/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email: dados.get("email"),
+          senha: dados.get("senha"),
+        }),
+      });
+      const resultado = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        throw new Error(resultado.message || "Não foi possível entrar. Confira seus dados.");
+      }
+      const usuario = { ...resultado.user, token: resultado.token };
+      window.sessionStorage.setItem("curriloslink-user", JSON.stringify(usuario));
+      navigate(usuario.tipoConta === "admin" ? "/admin" : usuario.tipoConta === "recrutador" ? "/recrutador" : "/perfil");
+    } catch (error) {
+      setMensagem(error.message || "Não foi possível conectar ao servidor.");
+    } finally {
+      setEnviando(false);
+    }
   }
 
   return (
@@ -79,7 +106,9 @@ export default function Login() {
                 <button className="forgot-link" type="button" onClick={() => setMensagem("A recuperação de senha estará disponível quando a autenticação for configurada.")}>Esqueceu a senha?</button>
               </div>
 
-              <button className="login-submit" type="submit">Entrar <ArrowRight size={17} /></button>
+              <button className="login-submit" type="submit" disabled={enviando}>
+                {enviando ? "Verificando..." : <>Entrar <ArrowRight size={17} /></>}
+              </button>
               {mensagem && <p className="login-message" role="status">{mensagem}</p>}
             </form>
 

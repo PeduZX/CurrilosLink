@@ -1,0 +1,1 @@
+Código da interface React. main.jsx configura tema e rotas; components contém peças reutilizáveis; screens contém páginas; styles guarda CSS; data contém opções locais; context e hooks compartilham estado e lógica; script contém código auxiliar legado.

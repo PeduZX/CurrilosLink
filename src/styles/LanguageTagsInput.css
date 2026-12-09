@@ -1,0 +1,117 @@
+.language-tags-control {
+  display: grid;
+  gap: 9px;
+  width: 100%;
+}
+
+.language-tags-control > small {
+  color: var(--text-muted, #667085);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.language-tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px;
+  border: 1px solid var(--border, #dce3ed);
+  border-radius: 10px;
+  background: var(--surface, #fff);
+}
+
+.language-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  padding: 5px 8px;
+  border: 1px solid color-mix(in srgb, var(--accent, #5965d8) 22%, transparent);
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--accent, #5965d8) 10%, transparent);
+  color: var(--accent-strong, #414db8);
+  font-size: 12px;
+}
+
+.language-tag button {
+  display: grid;
+  place-items: center;
+  width: 19px;
+  height: 19px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.language-tag button:hover {
+  background: color-mix(in srgb, currentColor 14%, transparent);
+}
+
+.language-select-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+}
+
+.language-select-row select {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid var(--border, #dce3ed);
+  border-radius: 9px;
+  background: var(--surface, #fff);
+  color: var(--text, #182230);
+  font: inherit;
+}
+
+.language-select-row select:focus-visible,
+.language-add-button:focus-visible,
+.language-tag button:focus-visible {
+  outline: 2px solid var(--accent, #5965d8);
+  outline-offset: 2px;
+}
+
+.language-add-button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid var(--accent, #5965d8);
+  border-radius: 9px;
+  background: var(--accent, #5965d8);
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.language-add-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.language-add-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 420px) {
+  .language-select-row {
+    flex-direction: column;
+  }
+
+  .language-add-button {
+    width: 100%;
+  }
+}

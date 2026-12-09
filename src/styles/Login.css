@@ -26,7 +26,7 @@
   align-items: center;
   padding: 64px clamp(32px, 5.3vw, 76px);
   overflow: hidden;
-  background: linear-gradient(145deg, #082f49 0%, #075985 52%, #0ea5e9 100%);
+  background: linear-gradient(145deg, #082f49 0%, #075985 52%, #0369a1 100%);
   color: #fff;
 }
 .login-intro::before,
@@ -118,7 +118,7 @@
   position: absolute;
   left: clamp(32px, 5.3vw, 76px);
   bottom: 29px;
-  color: #a5d8f2;
+  color: #d0eafa;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.2px;
@@ -190,7 +190,7 @@
   align-items: center;
   gap: 13px;
   margin: 23px 0;
-  color: #737373;
+  color: #858585;
   font-size: 11px;
   white-space: nowrap;
 }
@@ -220,7 +220,7 @@
   padding: 0 13px;
   border: 1px solid #404040;
   border-radius: 8px;
-  color: #737373;
+  color: #858585;
   background: #0a0a0a;
   transition:
     border-color 0.18s,
@@ -241,14 +241,14 @@
   font-size: 13px;
 }
 .login-input-wrap input::placeholder {
-  color: #737373;
+  color: #858585;
 }
 .password-toggle {
   display: inline-flex;
   padding: 3px;
   border: 0;
   background: transparent;
-  color: #737373;
+  color: #858585;
   cursor: pointer;
 }
 .password-toggle:hover {
@@ -292,7 +292,7 @@
   gap: 9px;
   border: 0;
   border-radius: 8px;
-  background: #0ea5e9;
+  background: #0369a1;
   color: #fff;
   font: inherit;
   font-size: 13px;
@@ -305,7 +305,7 @@
 }
 .login-submit:hover {
   transform: translateY(-1px);
-  background: #0284c7;
+  background: #075985;
   box-shadow: 0 9px 20px rgba(14, 165, 233, 0.28);
 }
 .login-message {
@@ -319,7 +319,7 @@
 }
 .login-terms {
   margin-top: 32px;
-  color: #737373;
+  color: #858585;
   text-align: center;
   font-size: 10px;
   line-height: 1.7;

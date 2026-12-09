@@ -27,6 +27,7 @@
 .profile-detail dd { margin-top: 6px; color: #e5e5e5; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; white-space: pre-wrap; }
 .profile-form { margin-top: 6px; }
 .profile-form .form-field input, .profile-form .form-field select, .profile-form .form-field textarea { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #404040; border-radius: 8px; outline: none; background: #0a0a0a; color: #f5f5f5; font: inherit; color-scheme: dark; }
+.profile-form .city-select-hint { color: #858585; font-size: 11px; line-height: 1.4; }
 .profile-form .form-field textarea { resize: vertical; }
 .profile-form .form-field input:focus, .profile-form .form-field select:focus, .profile-form .form-field textarea:focus { border-color: #0ea5e9; box-shadow: 0 0 0 3px rgba(14,165,233,.15); }
 .profile-form .form-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 26px; }
